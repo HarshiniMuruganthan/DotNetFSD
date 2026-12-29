@@ -1,0 +1,16 @@
+D:\HEXAWARE TRAINING\DotNetFSD\FacilityCare\bin\Debug\net10.0\FacilityCare.exe
+D:\HEXAWARE TRAINING\DotNetFSD\FacilityCare\bin\Debug\net10.0\FacilityCare.deps.json
+D:\HEXAWARE TRAINING\DotNetFSD\FacilityCare\bin\Debug\net10.0\FacilityCare.runtimeconfig.json
+D:\HEXAWARE TRAINING\DotNetFSD\FacilityCare\bin\Debug\net10.0\FacilityCare.runtimeconfig.dev.json
+D:\HEXAWARE TRAINING\DotNetFSD\FacilityCare\bin\Debug\net10.0\FacilityCare.dll
+D:\HEXAWARE TRAINING\DotNetFSD\FacilityCare\bin\Debug\net10.0\FacilityCare.pdb
+D:\HEXAWARE TRAINING\DotNetFSD\FacilityCare\obj\Debug\net10.0\FacilityCare.GeneratedMSBuildEditorConfig.editorconfig
+D:\HEXAWARE TRAINING\DotNetFSD\FacilityCare\obj\Debug\net10.0\FacilityCare.AssemblyInfoInputs.cache
+D:\HEXAWARE TRAINING\DotNetFSD\FacilityCare\obj\Debug\net10.0\FacilityCare.AssemblyInfo.cs
+D:\HEXAWARE TRAINING\DotNetFSD\FacilityCare\obj\Debug\net10.0\FacilityCare.csproj.CoreCompileInputs.cache
+D:\HEXAWARE TRAINING\DotNetFSD\FacilityCare\obj\Debug\net10.0\FacilityCare.dll
+D:\HEXAWARE TRAINING\DotNetFSD\FacilityCare\obj\Debug\net10.0\refint\FacilityCare.dll
+D:\HEXAWARE TRAINING\DotNetFSD\FacilityCare\obj\Debug\net10.0\FacilityCare.pdb
+D:\HEXAWARE TRAINING\DotNetFSD\FacilityCare\obj\Debug\net10.0\FacilityCare.genruntimeconfig.cache
+D:\HEXAWARE TRAINING\DotNetFSD\FacilityCare\obj\Debug\net10.0\ref\FacilityCare.dll
+D:\HEXAWARE TRAINING\DotNetFSD\FacilityCare\obj\Debug\net10.0\Facility.02F6CF8D.Up2Date
