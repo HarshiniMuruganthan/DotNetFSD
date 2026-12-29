@@ -1,0 +1,17 @@
+D:\HEXAWARE TRAINING\DotNetFSD\TravelDesk\bin\Debug\net10.0\TravelDesk.exe
+D:\HEXAWARE TRAINING\DotNetFSD\TravelDesk\bin\Debug\net10.0\TravelDesk.deps.json
+D:\HEXAWARE TRAINING\DotNetFSD\TravelDesk\bin\Debug\net10.0\TravelDesk.runtimeconfig.json
+D:\HEXAWARE TRAINING\DotNetFSD\TravelDesk\bin\Debug\net10.0\TravelDesk.runtimeconfig.dev.json
+D:\HEXAWARE TRAINING\DotNetFSD\TravelDesk\bin\Debug\net10.0\TravelDesk.dll
+D:\HEXAWARE TRAINING\DotNetFSD\TravelDesk\bin\Debug\net10.0\TravelDesk.pdb
+D:\HEXAWARE TRAINING\DotNetFSD\TravelDesk\obj\Debug\net10.0\TravelDesk.GeneratedMSBuildEditorConfig.editorconfig
+D:\HEXAWARE TRAINING\DotNetFSD\TravelDesk\obj\Debug\net10.0\TravelDesk.AssemblyInfoInputs.cache
+D:\HEXAWARE TRAINING\DotNetFSD\TravelDesk\obj\Debug\net10.0\TravelDesk.AssemblyInfo.cs
+D:\HEXAWARE TRAINING\DotNetFSD\TravelDesk\obj\Debug\net10.0\TravelDesk.csproj.CoreCompileInputs.cache
+D:\HEXAWARE TRAINING\DotNetFSD\TravelDesk\obj\Debug\net10.0\TravelDesk.sourcelink.json
+D:\HEXAWARE TRAINING\DotNetFSD\TravelDesk\obj\Debug\net10.0\TravelDesk.dll
+D:\HEXAWARE TRAINING\DotNetFSD\TravelDesk\obj\Debug\net10.0\refint\TravelDesk.dll
+D:\HEXAWARE TRAINING\DotNetFSD\TravelDesk\obj\Debug\net10.0\TravelDesk.pdb
+D:\HEXAWARE TRAINING\DotNetFSD\TravelDesk\obj\Debug\net10.0\TravelDesk.genruntimeconfig.cache
+D:\HEXAWARE TRAINING\DotNetFSD\TravelDesk\obj\Debug\net10.0\ref\TravelDesk.dll
+D:\HEXAWARE TRAINING\DotNetFSD\TravelDesk\obj\Debug\net10.0\TravelDesk.csproj.Up2Date
