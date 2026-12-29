@@ -1,0 +1,17 @@
+D:\HEXAWARE TRAINING\DotNetFSD\EquipWatch\obj\Debug\net10.0\EquipWatch.GeneratedMSBuildEditorConfig.editorconfig
+D:\HEXAWARE TRAINING\DotNetFSD\EquipWatch\obj\Debug\net10.0\EquipWatch.AssemblyInfoInputs.cache
+D:\HEXAWARE TRAINING\DotNetFSD\EquipWatch\obj\Debug\net10.0\EquipWatch.AssemblyInfo.cs
+D:\HEXAWARE TRAINING\DotNetFSD\EquipWatch\obj\Debug\net10.0\EquipWatch.csproj.CoreCompileInputs.cache
+D:\HEXAWARE TRAINING\DotNetFSD\EquipWatch\obj\Debug\net10.0\EquipWatch.sourcelink.json
+D:\HEXAWARE TRAINING\DotNetFSD\EquipWatch\bin\Debug\net10.0\EquipWatch.exe
+D:\HEXAWARE TRAINING\DotNetFSD\EquipWatch\bin\Debug\net10.0\EquipWatch.deps.json
+D:\HEXAWARE TRAINING\DotNetFSD\EquipWatch\bin\Debug\net10.0\EquipWatch.runtimeconfig.json
+D:\HEXAWARE TRAINING\DotNetFSD\EquipWatch\bin\Debug\net10.0\EquipWatch.runtimeconfig.dev.json
+D:\HEXAWARE TRAINING\DotNetFSD\EquipWatch\bin\Debug\net10.0\EquipWatch.dll
+D:\HEXAWARE TRAINING\DotNetFSD\EquipWatch\bin\Debug\net10.0\EquipWatch.pdb
+D:\HEXAWARE TRAINING\DotNetFSD\EquipWatch\obj\Debug\net10.0\EquipWatch.dll
+D:\HEXAWARE TRAINING\DotNetFSD\EquipWatch\obj\Debug\net10.0\refint\EquipWatch.dll
+D:\HEXAWARE TRAINING\DotNetFSD\EquipWatch\obj\Debug\net10.0\EquipWatch.pdb
+D:\HEXAWARE TRAINING\DotNetFSD\EquipWatch\obj\Debug\net10.0\EquipWatch.genruntimeconfig.cache
+D:\HEXAWARE TRAINING\DotNetFSD\EquipWatch\obj\Debug\net10.0\ref\EquipWatch.dll
+D:\HEXAWARE TRAINING\DotNetFSD\EquipWatch\obj\Debug\net10.0\EquipWatch.csproj.Up2Date
